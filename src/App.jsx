@@ -1,6 +1,6 @@
 function App() {
   return (
-    <div className="mx-auto max-w-md mt-16">
+    <div className="mx-auto max-w-md mt-8">
       <Header />
       <Balance />
       <IncomeExpense />
@@ -13,16 +13,16 @@ function App() {
 export default App;
 function Header() {
   return (
-    <div className="text-center">
+    <div className="text-center font-bold text-2xl">
       <h1>Expense Tracker</h1>
     </div>
   );
 }
 function Balance() {
   return (
-    <div>
+    <div className="font-bold">
       <h2>Your Balance</h2>
-      <h1>$2000.00</h1>
+      <h2 className="text-2xl">$2000.00</h2>
     </div>
   );
 }
