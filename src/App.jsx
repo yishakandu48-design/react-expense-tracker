@@ -28,13 +28,13 @@ function Balance() {
 }
 function IncomeExpense() {
   return (
-    <div className="text-center flex gap-16 py-4 px-8 shadow-sm">
-      <div>
+    <div className="text-center flex justify-between py-4 px-16 shadow-sm">
+      <div className="text-xl font-semibold">
         <h3>Income</h3>
         <h2 className="text-blue-600">$500</h2>
       </div>
       <div className="h-8 w-px bg-gray-300"></div>
-      <div>
+      <div className="text-xl font-semibold">
         <h3>Expense</h3>
         <h2 className="text-red-600">$200</h2>
       </div>
