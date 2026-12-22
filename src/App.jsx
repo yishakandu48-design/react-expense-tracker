@@ -44,7 +44,7 @@ function IncomeExpense() {
 function TransactionList() {
   return (
     <div className="mt-4">
-      <h2>History</h2>
+      <h2 className="text-lg font-semibold">History</h2>
       <div className="max-w-md h-px bg-gray-300"></div>
       <Transaction />
     </div>
@@ -52,7 +52,7 @@ function TransactionList() {
 }
 function Transaction() {
   return (
-    <div className="flex justify-between p-4">
+    <div className="flex justify-between p-4 text-base font-medium">
       <p>cash</p>
       <p>+100</p>
     </div>
@@ -60,8 +60,8 @@ function Transaction() {
 }
 function AddTransaction() {
   return (
-    <div className="mt-4">
-      <h2>Add Transaction</h2>
+    <div className="mt-4 ">
+      <h2 className="text-xl font-bold">Add Transaction</h2>
       <div className="max-w-md h-px bg-gray-300"></div>
       <TransactionInput />
       <Button />
@@ -71,14 +71,16 @@ function AddTransaction() {
 function TransactionInput() {
   return (
     <>
-      <h3 className="mt-4">Text</h3>
+      <h3 className="mt-4 text-lg font-semibold">Text</h3>
       <input
         type="text"
         placeholder="Enter tex..."
         className="shadow-sm w-full p-3 outline-none"
       />
-      <h3 className="mt-4">Amount</h3>
-      <h3>(negative-expense,postive-income )</h3>
+      <h3 className="mt-4 text-lg font-semibold">Amount</h3>
+      <h3 className="text-lg font-semibold">
+        (negative-expense,postive-income )
+      </h3>
       <input
         type="number"
         placeholder="Enter amount"
