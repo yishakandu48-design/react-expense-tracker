@@ -1,6 +1,6 @@
 function App() {
   return (
-    <div className="mx-auto max-w-md mt-8">
+    <div className="mx-auto max-w-md mt-4">
       <Header />
       <Balance />
       <IncomeExpense />
@@ -31,7 +31,7 @@ function IncomeExpense() {
     <div className="text-center flex justify-between py-4 px-16 shadow-sm">
       <div className="text-xl font-semibold">
         <h3>Income</h3>
-        <h2 className="text-blue-600">$500</h2>
+        <h2 className="text-green-600">$500</h2>
       </div>
       <div className="h-8 w-px bg-gray-300"></div>
       <div className="text-xl font-semibold">
@@ -79,7 +79,7 @@ function TransactionInput() {
       />
       <h3 className="mt-4 text-lg font-semibold">Amount</h3>
       <h3 className="text-lg font-semibold">
-        (negative-expense,postive-income )
+        (negative-expense,positive-income )
       </h3>
       <input
         type="number"
