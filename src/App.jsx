@@ -1,6 +1,6 @@
 function App() {
   return (
-    <div className="mx-auto max-w-md mt-32">
+    <div className="mx-auto max-w-md mt-16">
       <Header />
       <Balance />
       <IncomeExpense />
@@ -64,18 +64,33 @@ function AddTransaction() {
       <h2>Add Transaction</h2>
       <div className="max-w-md h-px bg-gray-300"></div>
       <TransactionInput />
+      <Button />
     </div>
   );
 }
 function TransactionInput() {
   return (
     <>
-      <h3>Text</h3>
+      <h3 className="mt-4">Text</h3>
       <input
         type="text"
         placeholder="Enter tex..."
         className="shadow-sm w-full p-3 outline-none"
       />
+      <h3 className="mt-4">Amount</h3>
+      <h3>(negative-expense,postive-income )</h3>
+      <input
+        type="number"
+        placeholder="Enter amount"
+        className="shadow-sm w-full p-3 outline-none"
+      />
     </>
+  );
+}
+function Button() {
+  return (
+    <button className="w-full bg-blue-600 text-white mt-4 p-2">
+      Add Transaction
+    </button>
   );
 }
