@@ -5,7 +5,7 @@ function App() {
       <Balance />
       <IncomeExpense />
       <TransactionList />
-      {/*   <NewTransaction /> */}
+      <AddTransaction />
     </div>
   );
 }
@@ -43,8 +43,26 @@ function IncomeExpense() {
 }
 function TransactionList() {
   return (
-    <>
-      <h2>History</h2>;
-    </>
+    <div className="mt-4">
+      <h2>History</h2>
+      <div className="max-w-md h-px bg-gray-300"></div>
+      <Transaction />
+    </div>
+  );
+}
+function Transaction() {
+  return (
+    <div className="flex justify-between p-4">
+      <p>cash</p>
+      <p>+100</p>
+    </div>
+  );
+}
+function AddTransaction() {
+  return (
+    <div>
+      <h2>History</h2>
+      <div className="max-w-md h-px bg-gray-300"></div>
+    </div>
   );
 }
