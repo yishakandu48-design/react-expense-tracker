@@ -89,7 +89,7 @@ function TransactionInput() {
 }
 function Button() {
   return (
-    <button className="w-full bg-blue-600 text-white mt-4 p-2">
+    <button className="w-full bg-blue-600 text-white mt-4 p-2 cursor-pointer">
       Add Transaction
     </button>
   );
