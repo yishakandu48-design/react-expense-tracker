@@ -60,8 +60,8 @@ function Transaction() {
 }
 function AddTransaction() {
   return (
-    <div>
-      <h2>History</h2>
+    <div className="mt-4">
+      <h2>Add Transaction</h2>
       <div className="max-w-md h-px bg-gray-300"></div>
     </div>
   );
