@@ -63,6 +63,19 @@ function AddTransaction() {
     <div className="mt-4">
       <h2>Add Transaction</h2>
       <div className="max-w-md h-px bg-gray-300"></div>
+      <TransactionInput />
     </div>
+  );
+}
+function TransactionInput() {
+  return (
+    <>
+      <h3>Text</h3>
+      <input
+        type="text"
+        placeholder="Enter tex..."
+        className="shadow-sm w-full p-3 outline-none"
+      />
+    </>
   );
 }
